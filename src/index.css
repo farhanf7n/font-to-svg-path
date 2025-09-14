@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/* Modern Dashboard Theme */
+:root {
+  --bg-primary: linear-gradient(135deg, #f5f3f0 0%, #ece8e1 100%);
+  --bg-secondary: rgba(255, 255, 255, 0.8);
+  --bg-card: rgba(255, 255, 255, 0.95);
+  --accent-primary: #f59e0b;
+  --accent-secondary: #fbbf24;
+  --accent-warm: #f97316;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --border-color: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    sans-serif;
+}
+
+/* Glassmorphism Card Effect */
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1), 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.glass-card-secondary {
+  background: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+/* Modern Button Styles */
+.modern-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.625rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.modern-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.625rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  background: linear-gradient(to right, rgb(251 191 36), rgb(249 115 22));
+  color: white;
+}
+
+.modern-btn-primary:hover {
+  background: linear-gradient(to right, rgb(245 158 11), rgb(234 88 12));
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+.modern-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.625rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  background-color: rgb(255 255 255 / 0.8);
+  color: rgb(55 65 81);
+  border: 1px solid rgb(229 231 235);
+}
+
+.modern-btn-secondary:hover {
+  background-color: white;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+/* SVG preview styling */
+#svg-render {
+  overflow-x: auto;
+}
+
+svg {
+  margin: 1.25rem 0;
+  overflow: visible;
+}
+
+/* Error display */
+#error-display {
+  color: rgb(220 38 38);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Textarea styling */
+textarea {
+  min-height: 300px;
+  width: 100%;
+  max-width: 48rem;
+  max-height: 500px;
+  border-radius: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  box-sizing: border-box;
+  outline: none;
+  border: 2px solid rgb(209 213 219);
+  transition: all 0.3s;
+}
+
+textarea:focus {
+  border-color: rgb(251 191 36);
+}
+
+/* Modern Slider Styles */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 50px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f59e0b, #f97316);
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid white;
+}
+
+input[type="range"]::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f59e0b, #f97316);
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid white;
+}
+
+/* Font dropdown styling for better preview */
+.font-dropdown {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+  padding-right: 40px;
+}
+
+.font-dropdown option {
+  padding: 12px 16px;
+  font-size: 16px;
+  line-height: 1.5;
+  min-height: 48px;
+  background-color: white;
+}
+
+.font-dropdown option:hover {
+  background-color: #f3f4f6;
+}
+
+/* Ensure fonts load properly in dropdown */
+.font-dropdown option[style*="font-family"] {
+  font-display: swap;
+}
